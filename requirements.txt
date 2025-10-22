@@ -1,0 +1,7 @@
+torch>=2.0.0
+transformers>=4.46.3
+tokenizers>=0.20.3
+flash-attn>=2.7.3
+Pillow>=10.0.0
+accelerate>=0.20.0
+gradio>=4.0.0
